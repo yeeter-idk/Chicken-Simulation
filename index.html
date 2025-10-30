@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chickens!!!!</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+  
+  Time Speeds: <br>
+  &nbsp;&nbsp;&nbsp;&nbsp;<input type="radio" name="timeSpeeds" id="option1x" checked=true>
+  <label for="option1x">1x</label><br>
+  &nbsp;&nbsp;&nbsp;&nbsp;<input type="radio" name="timeSpeeds" id="option3x">
+  <label for="option3x">3x</label><br>
+  &nbsp;&nbsp;&nbsp;&nbsp;<input type="radio" name="timeSpeeds" id="option10x">
+  <label for="option10x">10x</label><br>
+  
+  <textarea id="eventDisplay" readonly=true cols=50 rows=8></textarea><br>
+  <button onclick="downloadFile('chickSimLogs.txt', eventManager.history.join('\n'))">Download History</button>
+  <canvas id="graph"></canvas>
+  
+  <script src="utils.js"></script>
+  <script src="graphs.js"></script>
+  <script src="displayingInformation.js"></script>
+  <script src="food.js"></script>
+  <script src="chicken.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

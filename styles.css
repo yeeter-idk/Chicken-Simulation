@@ -1,0 +1,13 @@
+html, body{
+  margin: 0px;
+  font-family: arial;
+}
+
+canvas{
+  width: 100%;
+}
+
+textarea{
+  width: 100%;
+  box-sizing: border-box;
+}
