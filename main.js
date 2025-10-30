@@ -8,6 +8,8 @@ let timeManager = {
   speed: 10,
   fps: 0,
   update: function() {
+    if(document.getElementById("optionPause").checked)
+      this.speed = 0;
     if(document.getElementById("option1x").checked)
       this.speed = 1;
     if(document.getElementById("option3x").checked)
@@ -18,9 +20,11 @@ let timeManager = {
     let curTime = performance.now();
     if(this.st < 1)
       this.st = curTime;
-    deltaTime = ((curTime - this.st) / 1000) * this.speed;
+    let timeDiff = (curTime - this.st) / 1000;
     
-    this.fps = this.fps * 0.98 + deltaTime / this.speed * 0.02;
+    deltaTime = timeDiff * this.speed;
+    
+    this.fps = this.fps * 0.98 + timeDiff * 0.02;
     
     this.time += deltaTime;
     this.st = curTime; 
