@@ -11,3 +11,10 @@ textarea{
   width: 100%;
   box-sizing: border-box;
 }
+
+.notice{
+  /*width: 100%;*/
+  text-align: center;
+  justify-content: center;
+  color: #aaa;
+}

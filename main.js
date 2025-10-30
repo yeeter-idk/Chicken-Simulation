@@ -22,6 +22,13 @@ let timeManager = {
       this.st = curTime;
     let timeDiff = (curTime - this.st) / 1000;
     
+    if(timeDiff > 3){
+      timeDiff = 0;
+      this.speed = 0;
+      
+      document.getElementById("optionPause").checked = true;
+    }
+    
     deltaTime = timeDiff * this.speed;
     
     this.fps = this.fps * 0.98 + timeDiff * 0.02;

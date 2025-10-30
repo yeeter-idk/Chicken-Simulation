@@ -20,8 +20,12 @@
   <label for="option10x">10x</label><br>
   
   <textarea id="eventDisplay" readonly=true cols=50 rows=8></textarea><br>
-  <button onclick="downloadFile('chickSimLogs.txt', eventManager.history.join('\n'))">Download History</button>
+  <button onclick="downloadFile('chickSimLogs.txt', eventManager.history.join('\n'))">Download History (.txt)</button>
   <canvas id="graph"></canvas>
+  
+  <br>
+  <div class="notice">I'm open to suggestions.</div>
+  
   
   <script src="utils.js"></script>
   <script src="graphs.js"></script>
